@@ -1,26 +1,96 @@
-# Привет, я Ксения!
+<h1 align="center">~ $ whoami</h1>
 
-Разрабатываю практические уроки по генеративному ИИ и вайб-кодингу для взрослых и подростков. С Codex создаю веб-приложения, инструменты для работы с данными и игровые прототипы. В учебных проектах показываю, как описать задачу, собрать первый рабочий вариант и проверить его на пользовательских сценариях.
+<p align="center">
+  <b>COLORFUL</b> — vibe coder<br/>
+  <i>идея → прототип за вечер</i>
+</p>
 
-## Открытые проекты
+<p align="center">
+  <img src="https://img.shields.io/badge/python-000000?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" />
+  <img src="https://img.shields.io/badge/no--code-000000?style=for-the-badge&logo=n8n&logoColor=FF2E97" alt="No-code" />
+  <img src="https://img.shields.io/badge/bots-000000?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Bots" />
+  <img src="https://img.shields.io/badge/automation-000000?style=for-the-badge&logo=zapier&logoColor=FFD400" alt="Automation" />
+</p>
 
-- **Дизайн учебных презентаций ZeroCoder.** Система для создания автономных HTML-презентаций. В репозитории есть шаблон, галерея слайдов и скилл Codex с правилами оформления. [Шаблон и галерея](https://github.com/KseniyaZaitseva1/zerocoder-presentation-design)
-- **StudyQuest.** Браузерная игра для подростков. За выполненные учебные задания игрок получает очки, покупает снаряжение и развивает героя для боёв на арене. [Код StudyQuest](https://github.com/KseniyaZaitseva1/studyquest)
-- **Каталог нейросетей.** Веб-приложение с фильтрами по категории и стоимости, а также готовыми промптами. Сделано на React, Vite и Tailwind CSS. [Код каталога](https://github.com/KseniyaZaitseva1/ai-neural-networks-library)
+```console
+$ whoami
+COLORFUL — vibe coder
 
-## Другие разработки
+$ cat vibe.txt
+"Пишу код настроением. Если работает — не трогай."
 
-- **RenovaPro** — лендинг ремонтной компании и CRM для менеджеров. Заявка с сайта попадает в воронку, где менеджер ведёт задачи и историю общения с клиентом.
-- **Инструмент для обезличивания таблиц** — настольное приложение для Excel, CSV и TSV. Заменяет выбранные значения перед обработкой таблицы и восстанавливает их по ключу, который хранится на компьютере.
-- **Семейный веб-сервис** — общий календарь, список желаний и интерактивный фотоальбом с локальным хранением данных в SQLite.
-- **Игровые прототипы** — пиксельная аркада *Dragon Pixel Quest* на Unity и платформер *«Тень опаздывает»* на Python и Pygame.
+$ ls ~/projects
+bots/  automations/  half-finished-ideas/
 
-## Чему учу
+$ ./ship.sh
+[ OK ] собрал. запустил. оно живое.
+```
 
-В курсе **«ChatGPT и Codex»** студенты собирают лендинг по брифу клиента, превращают запись встречи в протокол и рабочие материалы, подключают GitHub к Codex через MCP (Model Context Protocol). К урокам я готовлю презентации, которые открываются без интернета, исходные файлы, промпты и критерии проверки.
+## `> about`
 
-Для подростков разрабатываю занятия по вайб-кодингу, где ученики уточняют пожелания заказчика, составляют техническое задание и учатся по нему проверять результат.
+Вайб-кодер. Делаю ботов и автоматизации — чтобы рутина делалась сама,
+а руки оставались свободными для следующей странной идеи.
 
-## Связаться
+- 🧠 придумываю быстро, ломаю ещё быстрее
+- ⚙️ соединяю Python и no-code в одну рабочую схему
+- 🚀 верю в «запустил криво, но запустил»
+- ☕️ код на 80% состоит из кофе и упорства
 
-[Написать на почту](mailto:kv.zayceva@gmail.com). Первая консультация — **бесплатно**.
+## `> stack`
+
+```console
+$ which python no-code
+/usr/bin/python        # скрипты, парсеры, боты
+/usr/bin/no-code       # n8n, Supabase, Vercel, Railway
+```
+
+<p>
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=39FF14" />
+  <img src="https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=FF2E97" />
+  <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=3ECF8E" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Railway-000000?style=flat-square&logo=railway&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/AI--tools-000000?style=flat-square&logo=openai&logoColor=00E5FF" />
+</p>
+
+## `> now`
+
+```diff
++ собираю ботов, которые отвечают за меня
++ автоматизирую всё, что можно автоматизировать
+- автоматизирую то, что не нужно было автоматизировать
+```
+
+## `> stats`
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=COLORFUL&show_icons=true&theme=synthwave&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=FF2E97&text_color=FFFFFF" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=COLORFUL&layout=compact&theme=synthwave&hide_border=true&bg_color=000000&title_color=39FF14&text_color=FFFFFF" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=COLORFUL&theme=synthwave&hide_border=true&background=000000&ring=39FF14&fire=FF2E97&currStreakLabel=00E5FF" alt="Streak" />
+</p>
+
+## `> connect`
+
+```console
+$ cat socials.txt
+telegram  → https://t.me/your_handle
+x         → https://x.com/your_handle
+website   → https://example.com
+```
+
+<p>
+  <a href="https://t.me/your_handle"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Telegram" /></a>
+  <a href="https://x.com/your_handle"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
+  <a href="https://example.com"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=googlechrome&logoColor=39FF14" alt="Website" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=COLORFUL&style=flat-square&color=FF2E97&label=visitors" alt="visitors" />
+</p>
+
+<p align="center">
+  <code>// если это читаешь — значит, оно задеплоилось. привет 👾</code>
+</p>
